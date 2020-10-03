@@ -3,7 +3,7 @@ Welcome to the `engg-metro` wiki! This is intended for anyone who would like an 
 - **Jayakrithi** - jayakrithi.shivakumar@students.mq.edu.au
 
 ## Subsystem Overviews
-1. [Comms Overview](https://github.com/natleco/engg-metro/wiki/1.0-Comms-Overview)
+1. **[Comms Overview](https://github.com/natleco/engg-metro/wiki/1.0-Comms-Overview)**
 2. State Machine Overview
 3. Motors Overview
 4. Sensors Overview
