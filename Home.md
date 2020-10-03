@@ -2,7 +2,7 @@ Welcome to the `engg-metro` wiki! This is intended for anyone who would like an 
 - **Nathan** - nathan.lecompte@students.mq.edu.au
 - **Jayakrithi** - jayakrithi.shivakumar@students.mq.edu.au
 
-## Subsystem Overviews
+## Overviews
 1. **[Comms Overview](https://github.com/natleco/engg-metro/wiki/1.0-Comms-Overview)**
 2. State Machine Overview
 3. Motors Overview
