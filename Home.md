@@ -6,4 +6,4 @@ Welcome to the `engg-metro` wiki! This is intended for anyone who would like an 
 1. **[Comms Overview](https://github.com/natleco/engg-metro/wiki/1.0-Comms-Overview)**
 2. State Machine Overview
 3. Motors Overview
-4. Sensors Overview
+4. **[Sensors Overview](https://github.com/natleco/engg-metro/wiki/4.0-Sensors-Overview)**
